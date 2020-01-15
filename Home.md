@@ -1,1 +1,1 @@
-Welcome to the VESM1-verkefni wiki!
+Farðu í VESM1 wiki
