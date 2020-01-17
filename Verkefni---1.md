@@ -6,4 +6,4 @@
 * Ég áhvað að hafa smelli lok
 * [Tinkercad-Verkefni-1](https://www.tinkercad.com/things/khNxXZS9cYX-verkefni1)
 
-Format: ![lengd og breidd](https://gyazo.com/6c791a651cd308b017919951cbfb47cc)
+![lengd og breidd](/images/tinker.png)
