@@ -6,4 +6,5 @@
 * Ég áhvað að hafa smelli lok
 * [Tinkercad-Verkefni-1](https://www.tinkercad.com/things/khNxXZS9cYX-verkefni1)
 
-![lengd og breidd]()
+![tinkercad](https://github.com/pallrun/VESM1-verkefni/blob/master/tinker.png)
+![tinkercad](https://github.com/pallrun/VESM1-verkefni/blob/master/tinker2.png)
