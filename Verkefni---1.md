@@ -1,4 +1,4 @@
-# Welcome to palli's Verkefni-1 wiki!
+# Verkefni-1 wiki!
 
 
 * Ég byrjaði á lokinu á kassanum svo fór ég í kassann sjálfan og náði að klára
