@@ -1,1 +1,0 @@
-# Welcome to palli's VESM1-verkefni wiki!
